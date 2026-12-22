@@ -1,5 +1,5 @@
 
-FROM registry.redhat.io/openshift/golang-builder:golang-builder-v1.25-rhel9 AS toolchain
+FROM registry.redhat.io/openshift/golang-builder:golang-builder-v1.26-rhel9 AS toolchain
 
 
 # Run this with docker build --build_arg $(go env GOPROXY) to override the goproxy
